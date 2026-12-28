@@ -231,7 +231,7 @@ Once everything is set up, send the reviewer:
 4. **WordPress URL** to verify the photo appears: `http://YOUR_IP/wp-admin/upload.php`
 5. **WordPress admin credentials** (in case they need to verify in the dashboard)
 
-See the `apple-reviewer-instructions.md` file for a ready-to-send message.
+Copy `apple-reviewer-instructions.example.md` to `apple-reviewer-instructions.md` in the project root. Fill in the temporary credentials only in that ignored local copy. The resubmission script reads it by default. Keep real account details out of the template and revoke the temporary access when review ends.
 
 ---
 
