@@ -23,3 +23,7 @@ Package.resolved
 output/
 build/
 __pycache__/
+
+# Local App Review notes and test server credentials
+/apple-reviewer-instructions.md
+/wordpress-credentials.txt

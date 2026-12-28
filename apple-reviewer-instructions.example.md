@@ -7,14 +7,14 @@ The app requires an SSH connection to a WordPress server. I have a live test ser
 STEP 1 — CREATE A PROFILE IN THE APP
 Open the app, create a new profile, and enter these settings:
 
-Profile Name: Test Profile
-Host: 150.136.174.3
-Port: 22
-Username: tester
-Authentication: Password
-Password: YjDUEquAe46lveCSf9
-WP Root Path: /var/www/html
-Staging Root: ~/wp-media-import
+Profile Name: [profile name]
+Host: [review server hostname]
+Port: [SSH port]
+Username: [SSH username]
+Authentication: [authentication method]
+Password: [temporary SSH password]
+WP Root Path: [WordPress root path]
+Staging Root: [staging path]
 
 Click "Test Connection" - you should see confirmations for SSH, WP-CLI, and WordPress detection. Then click Save.
 
@@ -26,9 +26,9 @@ Click the Upload button. The app will transfer test.jpg to the server via rsync 
 
 STEP 4 — VERIFY IN WORDPRESS
 Open the WordPress Media Library to confirm the image was imported:
-URL: http://150.136.174.3/wp-admin/upload.php
-Username: admin
-Password: bSdGAF2CQkn8lBTqje
+URL: [WordPress media library URL]
+Username: [WordPress username]
+Password: [temporary WordPress password]
 
 test.jpg should appear at the top of the Media Library.
 
