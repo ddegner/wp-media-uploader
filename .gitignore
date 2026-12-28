@@ -30,3 +30,7 @@ test.jpg
 # Vendored avifenc is built from pinned source by scripts/build-avifenc.sh
 # (which also writes the checksum); neither belongs in git history.
 Vendor/
+
+# Local App Review notes and test server credentials
+/apple-reviewer-instructions.md
+/wordpress-credentials.txt
